@@ -1,3 +1,3 @@
-<font color="#FF0000"> 2000 </font>
+<font color="#FF0000">2000</font>
 
 Welcome to the 002 wiki!
